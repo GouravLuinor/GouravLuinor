@@ -83,4 +83,4 @@ Turns a two-minute lifestyle profile into a plan covering nutrition, movement, s
 
 ### 📫 Reach me
 
-[LinkedIn](https://www.linkedin.com/in/gourav-kumar-singh-95257a31b) · [gauravopanime@gmail.com](mailto:gauravopanime@gmail.com) · [norai.tech](https://norai.tech)
+[LinkedIn](https://www.linkedin.com/in/gourav-kumar-singh-95257a31b) · [gouravksingh.dev@gmail.com](mailto:gouravksingh.dev@gmail.com) · [norai.tech](https://norai.tech)
