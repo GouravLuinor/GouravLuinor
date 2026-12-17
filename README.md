@@ -1,6 +1,6 @@
 ## Hi, I'm Gourav 👋
 
-I'm a Computer Science undergrad at **NIT Silchar** and a founding member of **[Nor AI Technologies](https://norai.tech)**, where I'm the AI lead and systems architect. I build AI systems that do real work: retrieval pipelines, stateful agents, and the full-stack products around them.
+I'm a Computer Science undergrad at **NIT Silchar**, and I work part-time as a Full-Stack & AI Engineer at **[Nor AI Technologies](https://norai.tech)**, a small early-stage startup. I build AI systems that do real work: retrieval pipelines, stateful agents, and the full-stack products around them.
 
 I also love competitive programming. I've solved 1400+ problems, I'm a **Codeforces Specialist**, and I won **Enigma 39.0**, NIT Silchar's flagship CP contest.
 
@@ -8,7 +8,7 @@ I also love competitive programming. I've solved 1400+ problems, I'm a **Codefor
 
 ### 🏢 Nor AI Technologies
 
-As one of the founding engineers at [norai.tech](https://norai.tech), I design the AI systems and make sure their answers follow rules a program can check. I built the company website and every free tool it ships:
+At [norai.tech](https://norai.tech), I build the AI features and make sure their answers follow rules a program can check. I built the company website and every free tool it ships:
 
 | Tool | What it does |
 |---|---|
